@@ -9,3 +9,7 @@ Every game must have a .json file in the `/games/installed/` folder. Otherwise, 
 ### Name
 
 The name of your game, obviously.
+
+### Command
+
+The part of the command you use to create a game. For example, `play:<command>`.
