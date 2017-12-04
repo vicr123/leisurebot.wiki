@@ -29,3 +29,19 @@ Denotes a multiplayer game.
 #### singleplayer
 
 Denotes a singleplayer game.
+
+### Directory
+
+The name of the folder in `/games/` that houses the game's content.
+
+### Require File
+
+The .js file that starts the game and contains the game class.
+
+### Join Message
+
+The message that gets sent when a game is created.
+
+### Room Closed Message
+
+The message that gets sent when a game is closed.
