@@ -12,4 +12,20 @@ The name of your game, obviously.
 
 ### Command
 
-The part of the command you use to create a game. For example, `play:<command>`.
+The part of the command you use to create a game. For example, `play:<command>`. Your game can have multiple `command`s.
+
+### Capabilities
+
+The capabilities of your game.
+
+#### play
+
+Unused.
+
+#### multiplayer
+
+Denotes a multiplayer game.
+
+#### singleplayer
+
+Denotes a singleplayer game.
