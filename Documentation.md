@@ -44,4 +44,16 @@ The message that gets sent when a game is created.
 
 ## Game Class
 
-In a game's set folder, there has to be a .js file with a `module.exports = class {}` inside. This is your game class.
+In a game's set folder, there has to be a .js file with a `module.exports = class {}` inside. This is your game class. The following are methods which the class is required to have.
+
+### constructor
+
+The constructor should take in the game id, the Discord client, and the user that created the game. You can do what you wish with these.
+
+### addMember()
+
+Takes in a Discord `member`. This method is used to add `member` to the game.
+
+### processCommand()
+
+Takes in `command`, `messageParts`, and `message`. `command` is the first word in the message, and the `messageParts` are all of the words after `command`. `message` is the Discord message.
