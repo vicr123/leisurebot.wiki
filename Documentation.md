@@ -41,7 +41,3 @@ The .js file that starts the game and contains the game class.
 ### Join Message
 
 The message that gets sent when a game is created.
-
-### Room Closed Message
-
-The message that gets sent when a game is closed.
